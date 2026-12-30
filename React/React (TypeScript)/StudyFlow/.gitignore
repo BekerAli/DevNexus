@@ -22,3 +22,6 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# StudyFlow notes
+React/React (TypeScript)/StudyFlow/note.txt
